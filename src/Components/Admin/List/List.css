@@ -1,0 +1,115 @@
+.user-list-container {
+    padding: 30px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+form input[type="search"] {
+    padding: 12px;
+    font-size: 1.1rem;
+    width: 320px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-right: 12px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="search"]:focus {
+    border-color: #4caf50;
+    outline: none;
+}
+
+form button {
+    padding: 12px 18px;
+    font-size: 1.1rem;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.user-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.user-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.user-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 18px;
+}
+
+.user-card p {
+    font-size: 1.2rem;
+    margin: 8px 0;
+    color: #333;
+}
+
+.user-card-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-card button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.user-card .delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.user-card .edit-btn {
+    background-color: #2196f3;
+    color: white;
+}
+
+.user-card button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}

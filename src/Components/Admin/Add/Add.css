@@ -1,0 +1,78 @@
+.add-comp {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.add-comp h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+#addadminform {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#addadminform input[type="text"],
+#addadminform input[type="email"],
+#addadminform input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+#addadminform input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+#addadminform button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+#addadminform button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+#addadminform input:required {
+    border-color: #ff0000;
+}
+
+#addadminform input:required:focus {
+    border-color: #ff0000;
+}
+
+#addadminform input:invalid {
+    border-color: #ff4d4d;
+}
+
+#addadminform input:invalid:focus {
+    border-color: #ff4d4d;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.6);
+}
+
+#addadminform .form-group {
+    margin-bottom: 10px;
+}

@@ -1,0 +1,116 @@
+/* Main Navbar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d4f6c; /* New main background color */
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 10px 30px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease;
+}
+
+.navbar:hover {
+    background-color: #3e6685; /* Slightly lighter shade */
+}
+
+/* Left section text */
+.navbar-left {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.navbar-left:hover {
+    color: #4bb7c5; /* Lighter accent color */
+}
+
+/* Right section with search and button */
+.navbar-right {
+    display: flex;
+    padding-right: 50px;
+    align-items: center;
+}
+
+.navbar-right form {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.navbar-right input[type="search"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.navbar-right input[type="search"]:focus {
+    border-color: #4bb7c5; /* Accent color */
+    outline: none;
+}
+
+.navbar-right button {
+    padding: 8px 14px;
+    margin: 5px;
+    background-color: #4bb7c5; /* New button color */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-right button:hover {
+    background-color: #3b9e9d; /* Darker shade of the button color */
+    transform: scale(1.05);
+}
+
+/* Body padding adjustment to avoid overlap with fixed navbar */
+body {
+    padding-top: 70px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    
+    .navbar-left {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .navbar-right {
+        width: 100%;
+        justify-content: space-between;
+        padding: 0;
+    }
+
+    .navbar-right form {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .navbar-right input[type="search"] {
+        width: 70%;
+    }
+
+    .navbar-right button {
+        width: 25%;
+    }
+}
